@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="ELAFA champions disability inclusion in climate action, education, entrepreneurship, and leadership — building resilient communities across coastal Kenya and beyond.">
+    <title>ELAFA | Unlimited by Fantasy</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Accessibility Widget -->
+<div class="accessibility-widget" id="accessibilityWidget">
+    <button class="accessibility-toggle" id="accessibilityToggle" aria-label="Open Accessibility Menu">
+        <i class="fas fa-universal-access"></i>
+    </button>
+    
+    <div class="accessibility-panel" id="accessibilityPanel">
+        <div class="accessibility-header">
+            <h3><i class="fas fa-universal-access"></i> Accessibility</h3>
+            <button class="close-panel" id="closeAccessibilityPanel" aria-label="Close Accessibility Menu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="accessibility-options">
+            <!-- Text Sizing -->
+            <div class="accessibility-group">
+                <h4>Text Size</h4>
+                <div class="button-group">
+                    <button class="accessibility-btn" data-action="decrease-font" aria-label="Decrease text size">
+                        <i class="fas fa-minus"></i> Smaller
+                    </button>
+                    <button class="accessibility-btn" data-action="reset-font" aria-label="Reset text size">
+                        <i class="fas fa-text-height"></i> Reset
+                    </button>
+                    <button class="accessibility-btn" data-action="increase-font" aria-label="Increase text size">
+                        <i class="fas fa-plus"></i> Larger
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Contrast & Display -->
+            <div class="accessibility-group">
+                <h4>Display</h4>
+                <div class="button-group">
+                    <button class="accessibility-btn" data-action="high-contrast" aria-label="Toggle high contrast">
+                        <i class="fas fa-adjust"></i> High Contrast
+                    </button>
+                    <button class="accessibility-btn" data-action="grayscale" aria-label="Toggle grayscale">
+                        <i class="fas fa-circle"></i> Grayscale
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Reading Aids -->
+            <div class="accessibility-group">
+                <h4>Reading Aids</h4>
+                <div class="button-group">
+                    <button class="accessibility-btn" data-action="underline-links" aria-label="Underline all links">
+                        <i class="fas fa-underline"></i> Underline Links
+                    </button>
+                    <button class="accessibility-btn" data-action="readable-font" aria-label="Toggle readable font">
+                        <i class="fas fa-font"></i> Readable Font
+                    </button>
+                    <button class="accessibility-btn" data-action="focus-outline" aria-label="Enhance focus outline">
+                        <i class="fas fa-border-style"></i> Focus Outline
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Reset All -->
+            <div class="accessibility-group">
+                <button class="accessibility-btn reset-all" data-action="reset-all" aria-label="Reset all accessibility settings">
+                    <i class="fas fa-undo-alt"></i> Reset All Settings
+                </button>
+            </div>
+        </div>
+        
+        <div class="accessibility-footer">
+            <p>ELAFA is committed to digital accessibility for all.</p>
+        </div>
+    </div>
+</div>
+
+<header>
+    <div class="container">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="ELAFA Logo" class="logo-img" onerror="this.src='https://placehold.co/200x60/0f5c3f/white?text=ELAFA'">
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#partners">Partners</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="btn-outline" onclick="window.location.href='#contact'">Donate / Partner</button>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge"><i class="fas fa-seedling"></i> 3+ years of impact</div>
+                <h1>Driving <span>Inclusive Change</span> for People and Planet</h1>
+                <p>ELAFA champions disability inclusion in climate action, education, entrepreneurship, and leadership — building resilient communities across coastal Kenya and beyond.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="window.location.href='#programs'"><i class="fas fa-arrow-right"></i> Explore Programs</button>
+                    <button class="btn-accent" onclick="window.location.href='#contact'">Get Involved</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/images/hero-bg.jpeg" alt="Community impact" class="hero-img" onerror="this.src='https://placehold.co/600x400/0f5c3f/white?text=ELAFA+Community'">
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Mission Vision -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Mission & Vision</h2>
+                <p>Driving systemic change through grassroots innovation and community-centered solutions.</p>
+            </div>
+            <div class="mission-vision">
+                <div class="mv-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Mission</h3>
+                    <p>To build an inclusive future where individuals with disabilities are empowered to lead and thrive in all aspects of society, shaping a better world for everyone.</p>
+                </div>
+                <div class="mv-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>Vision</h3>
+                    <p>Creating a future where disability is not a barrier but a pathway to innovation, collaboration and meaningful contribution. Ie advocating for equal opportunities, promoting accessibility and fostering inclusivity.</p>
+                </div>
+                <div class="mv-card">
+                    <i class="fas fa-shield"></i>
+                    <h3>Our Motto</h3>
+                    <p>Empowering abilities, embracing inclusion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="impact-section">
+        <div class="container">
+            <div class="section-header" style="color: white;">
+                <h2 style="color: white;">Our Impact</h2>
+                <p style="color: #e0f2e9;">Together with communities, we are creating measurable change</p>
+            </div>
+            <div class="stats-grid" id="statsGrid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label">Mangroves Planted</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="300">0</div>
+                    <div class="stat-label">Disability-led Entrepreneurs Trained</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Inclusive Leaders Empowered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="20">0</div>
+                    <div class="stat-label">Community Cleanups Conducted</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section - ALL PROGRAMS HAVE EXPANDABLE CONTENT -->
+    <section id="programs" class="programs-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Core Programs</h2>
+                <p>Holistic interventions that ignite potential and build resilience</p>
+            </div>
+            <div class="programs-grid">
+                <!-- Program 1: Education Access -->
+                <div class="program-card expandable-card">
+                    <div class="program-icon"><i class="fas fa-universal-access"></i></div>
+                    <!-- Image Carousel for this program -->
+                    <div class="program-carousel">
+                        <div class="carousel-container" id="carousel-1">
+                            <div class="carousel-track">
+                                <div class="carousel-slide">
+                                  <img src="assets/images/program-1.jpeg" alt="Education Program 1" class="carousel-img" onclick="openProgramLightbox(this.src, 'Education Access - Classroom Session', 'Students engaged in a STEM activity at a partner school in Mombasa.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Classroom+Session'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/edu-1.jpeg" alt="Education Program 2" class="carousel-img" onclick="openProgramLightbox(this.src, 'Education Access - Mentorship', 'Mentorship session with adolescent girls focusing on career guidance and self-esteem building.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Mentorship+Session'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/edu-2.jpeg" alt="Education Program 3" class="carousel-img" onclick="openProgramLightbox(this.src, 'Education Access - School Supplies', 'Distribution of school supplies and sanitary towels to 200 students.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=School+Supplies'">
+                                </div>
+                            </div>
+                            <button class="carousel-nav prev" onclick="scrollCarousel('carousel-1', -1)">&#10094;</button>
+                            <button class="carousel-nav next" onclick="scrollCarousel('carousel-1', 1)">&#10095;</button>
+                        </div>
+                    <div class="carousel-dots" id="dots-carousel-1"></div>
+                    </div>
+                    <h3>Inclusive Education & Talent Development</h3>
+                    <p class="program-short-desc">STEM labs, mentorship and creative arts for youth with disabilities.</p>
+                    
+                    <div class="program-expanded-content">
+                        <div class="expanded-inner">
+                            <h4>Breaking Barriers in Education</h4>
+                            <p>This program ensures children and youth with disabilities access quality education and opportunities. It includes STEM workshops, mentorship and creative arts initiatives that nurture talent and confidence.</p>
+                            <p class="impact-stats">We have supported <strong>500+ learners</strong> across coastal Kenya, equipping them with skills to thrive academically and professionally. </p>
+                            <div class="program-highlights">
+                                <span class="highlight-tag"><i class="fas fa-chalkboard-user"></i> Mentorship</span>
+                                <span class="highlight-tag"><i class="fas fa-robot"></i> STEM Labs</span>
+                                <span class="highlight-tag"><i class="fas fa-paint-brush"></i> Creative Arts</span>
+                                <span class="highlight-tag"><i class="fas fa-universal-access"></i> Disability Inclusion</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-learn-more" onclick="toggleProgramExpand(this)">
+                        <span class="btn-text">Learn More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+
+                <!-- Program 2: Grean Coast, Clean Oceans -->
+                <div class="program-card expandable-card">
+                    <div class="program-icon"><i class="fas fa-leaf"></i></div>
+                    <!-- Image Carousel for this program -->
+                    <div class="program-carousel">
+                        <div class="carousel-container" id="carousel-2">
+                            <div class="carousel-track">
+                                <div class="carousel-slide">
+                                  <img src="assets/images/program-2.jpeg" alt="Mangrove restoration site" class="carousel-img" onclick="openProgramLightbox(this.src, 'Green Coast - Mangrove Restoration', 'Community members planting mangroves along the coastline to restore marine ecosystems.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Mangrove+Restoration'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/mangrove-2.jpeg" alt="Mangrove nursery" class="carousel-img" onclick="openProgramLightbox(this.src, 'Green Coast - Mangrove Nursery', 'Preparing mangrove seedlings for planting in degraded coastal areas.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Mangrove+Nursery'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/cleanup-2.jpeg" alt="Beach cleanup activity" class="carousel-img" onclick="openProgramLightbox(this.src, 'Green Coast - Beach Cleanup', 'Inclusive teams removing plastic waste from beaches to protect marine life.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Beach+Cleanup'">
+                                </div>
+                            </div>
+                            <button class="carousel-nav prev" onclick="scrollCarousel('carousel-2', -1)">&#10094;</button>
+                            <button class="carousel-nav next" onclick="scrollCarousel('carousel-2', 1)">&#10095;</button>
+                        </div>
+                        <div class="carousel-dots" id="dots-carousel-2"></div>
+                    </div>
+                    <h3>Green Coast, Clean Oceans</h3>
+                    <p class="program-short-desc">Mangrove planting, beach cleanups and disability-led climate action.</p>
+                    
+                    <div class="program-expanded-content">
+                        <div class="expanded-inner">
+                            <h4>Inclusive Climate Justice</h4>
+                            <p>This initiative engages persons with disabilities in environmental conservation. Activities include mangrove restoration, ocean cleanups and advocacy for sustainable ecosystems. </p>
+                            <p class="impact-stats">Over <strong>5000 mangroves</strong> planted and <strong>20+ cleanups</strong> conducted along the coast, led by inclusive community teams.</p>
+                            <div class="program-highlights">
+                                <span class="highlight-tag"><i class="fas fa-leaf"></i> Mangrove Restoration</span>
+                                <span class="highlight-tag"><i class="fas fa-water"></i> Ocean Cleanups</span>
+                                <span class="highlight-tag"><i class="fas fa-users"></i> Disability Leadership</span>
+                                <span class="highlight-tag"><i class="fas fa-globe-africa"></i> Climate Advocacy</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-learn-more" onclick="toggleProgramExpand(this)">
+                        <span class="btn-text">Learn More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+
+                <!-- Program 3:Inclusive Entrepreneurship & Green-Blue Economy -->
+                <div class="program-card expandable-card">
+                    <div class="program-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <!-- Image Carousel for this program -->
+                    <div class="program-carousel">
+                        <div class="carousel-container" id="carousel-3">
+                            <div class="carousel-track">
+                                <div class="carousel-slide">
+                                  <img src="assets/images/program-3.jpeg" alt="Entrepreneurship training session" class="carousel-img" onclick="openProgramLightbox(this.src, 'Entrepreneurship - Business Training', 'Participants learning financial literacy and business planning skills.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Business+Training'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/entrepreneurship-3.jpeg" alt="Entrepreneurship mentorship" class="carousel-img" onclick="openProgramLightbox(this.src, 'Entrepreneurship - Mentorship', 'One-on-one mentorship for entrepreneurs with disabilities building sustainable businesses.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Entrepreneurship+Mentorship'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/economy-3.jpeg" alt="Blue economy marketplace" class="carousel-img" onclick="openProgramLightbox(this.src, 'Green-Blue Economy - Market Access', 'Entrepreneurs showcasing sustainable products at a local market linkage event.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Market+Access'">
+                                </div>
+                            </div>
+                            <button class="carousel-nav prev" onclick="scrollCarousel('carousel-3', -1)">&#10094;</button>
+                            <button class="carousel-nav next" onclick="scrollCarousel('carousel-3', 1)">&#10095;</button>
+                        </div>
+                        <div class="carousel-dots" id="dots-carousel-3"></div>
+                    </div>
+                    <h3>Inclusive Entrepreneurship & Green-Blue Economy</h3>
+                    <p class="program-short-desc">Business training, financial literacy and market linkages for PWDs.</p>
+                    
+                    <div class="program-expanded-content">
+                        <div class="expanded-inner">
+                            <h4>Economic Empowerment</h4>
+                            <p>This program equips persons with disabilities and youth with entrepreneurship skills, seed funding, and access to markets. It promotes sustainable businesses in the green and blue economy. </p>
+                            <p class="impact-stats">We have trained <strong>300+ entrepreneurs</strong> and supported <strong>50+ disability-led enterprises</strong> in coastal Kenya.</p>
+                            <div class="program-highlights">
+                                <span class="highlight-tag"><i class="fas fa-hand-holding-usd"></i> Seed Funding</span>
+                                <span class="highlight-tag"><i class="fas fa-chart-line"></i> Business Training</span>
+                                <span class="highlight-tag"><i class="fas fa-fish"></i> Blue Economy</span>
+                                <span class="highlight-tag"><i class="fas fa-users"></i> Inclusive Mentorship</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-learn-more" onclick="toggleProgramExpand(this)">
+                        <span class="btn-text">Learn More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+
+                <!-- Program 4: Inclusive Leadership Forum -->
+                <div class="program-card expandable-card">
+                    <div class="program-icon"><i class="fas fa-brain"></i></div>
+                                        <!-- Image Carousel for this program -->
+                    <div class="program-carousel">
+                        <div class="carousel-container" id="carousel-4">
+                            <div class="carousel-track">
+                                <div class="carousel-slide">
+                                  <img src="assets/images/program-4.jpeg" alt="Leadership workshop session" class="carousel-img" onclick="openProgramLightbox(this.src, 'Leadership Development - Workshop', 'Participants engaging in leadership skills training and team building exercises.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Leadership+Workshop'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/mental-4.jpg" alt="Mental health support session" class="carousel-img" onclick="openProgramLightbox(this.src, 'Mental Health - Safe Space', 'Facilitated mental health session providing peer support and counseling.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Mental+Health+Session'">
+                                </div>
+                                <div class="carousel-slide">
+                                  <img src="assets/images/leadership-4.jpeg" alt="Advocacy and governance forum" class="carousel-img" onclick="openProgramLightbox(this.src, 'Leadership - Advocacy Forum', 'Community leaders advocating for inclusive governance and disability rights.')" onerror="this.src='https://placehold.co/400x250/0f5c3f/white?text=Advocacy+Forum'">
+                                </div>
+                            </div>
+                            <button class="carousel-nav prev" onclick="scrollCarousel('carousel-4', -1)">&#10094;</button>
+                            <button class="carousel-nav next" onclick="scrollCarousel('carousel-4', 1)">&#10095;</button>
+                        </div>
+                        <div class="carousel-dots" id="dots-carousel-4"></div>
+                    </div>
+                    <h3>Mental Health & Leadership Development</h3>
+                    <p class="program-short-desc">Safe spaces, advocacy, and resilience-building for youth and women.</p>
+                    
+                    <div class="program-expanded-content">
+                        <div class="expanded-inner">
+                            <h4>Inclusive Leadership Forum</h4>
+                            <p>This program empowers women, youth, and persons with disabilities through leadership training, mental health support, and advocacy. It builds resilience and confidence to drive systemic change.</p>
+                            <p class="impact-stats">We have trained <strong>200+ leaders</strong> and facilitated <strong>15 forums</strong> on mental health and inclusive governance.</p>
+                            <div class="program-highlights">
+                                <span class="highlight-tag"><i class="fas fa-brain"></i> Mental Health</span>
+                                <span class="highlight-tag"><i class="fas fa-fist-raised"></i> Advocacy</span>
+                                <span class="highlight-tag"><i class="fas fa-users"></i> Leadership Training</span>
+                                <span class="highlight-tag"><i class="fas fa-hand-holding-heart"></i> Safe Spaces</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-learn-more" onclick="toggleProgramExpand(this)">
+                        <span class="btn-text">Learn More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Meet Our Leadership</h2>
+                <p>Dedicated changemakers shaping the future of ELAFA</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team-1.jpg" alt="Ruth Machocho" class="team-img" onerror="this.src='https://placehold.co/120x120/0f5c3f/white?text=AW'">
+                    </div>
+                    <h4>Ruth Machocho</h4>
+                    <p>Founder | Director</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team-2.jpg" alt="William Chambia" class="team-img" onerror="this.src='https://placehold.co/120x120/0f5c3f/white?text=WC'">
+                    </div>
+                    <h4>William Chambia</h4>
+                    <p>Monitoring and Evaluation Coordinator</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team-3.jpg" alt="Josfera Okenyuri" class="team-img" onerror="this.src='https://placehold.co/120x120/0f5c3f/white?text=JO'">
+                    </div>
+                    <h4>Josfera Okenyuri</h4>
+                    <p>Programs Manager</p>
+                </div>
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <img src="assets/images/team-4.jpg" alt="Josphat Mwadime" class="team-img" onerror="this.src='https://placehold.co/120x120/0f5c3f/white?text=JM'">
+                    </div>
+                    <h4>Josphat Mwadime</h4>
+                    <p>Finance Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Impact in Pictures</h2>
+                <p>Capturing moments of transformation, hope, and community empowerment</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item" onclick="openLightbox(0)">
+                    <img src="assets/images/gallery-1.jpeg" alt="Green Coast Cleanup" class="gallery-img" onerror="this.src='https://placehold.co/400x300/0f5c3f/white?text=Green+Coast+Clean+Oceans'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <h4>Green Coast, Clean Oceans</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item" onclick="openLightbox(1)">
+                    <img src="assets/images/gallery-2.jpeg" alt="Inclusive STEM Workshop" class="gallery-img" onerror="this.src='https://placehold.co/400x300/0f5c3f/white?text=Inclusive+STEM+Workshop'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <h4>STEM Workshop for Inclusive Education</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item" onclick="openLightbox(2)">
+                    <img src="assets/images/gallery-3.jpeg" alt="Leadership Forum" class="gallery-img" onerror="this.src='https://placehold.co/400x300/0f5c3f/white?text=Leadership+Forum'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <h4>Inclusive Leadership Forum</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item" onclick="openLightbox(3)">
+                    <img src="assets/images/gallery-4.jpeg" alt="Entrepreneurship Bootcamp" class="gallery-img" onerror="this.src='https://placehold.co/400x300/0f5c3f/white?text=Entrepreneurship'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <h4>Entrepreneurship & Blue Economy Bootcamp</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item" onclick="openLightbox(4)">
+                    <img src="assets/images/gallery-5.jpeg" alt="Inclusive Education Drive" class="gallery-img" onerror="this.src='https://placehold.co/400x300/0f5c3f/white?text=Inclusive+Education'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <h4>Inclusive Education Drive</h4>
+                    </div>
+                </div>
+                
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item" onclick="openLightbox(5)">
+                    <img src="assets/images/gallery-6.jpeg" alt="Mental Health Forum" class="gallery-img" onerror="this.src='https://placehold.co/400x300/0f5c3f/white?text=Mental+Health'">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <h4>Mental Health & Disability Inclusion Forum</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="lightboxModal" class="lightbox-modal">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="Gallery Image">
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <div class="lightbox-details">
+                    <p><i class="fas fa-calendar-alt"></i> <span id="lightboxDate"></span></p>
+                    <p><i class="fas fa-map-marker-alt"></i> <span id="lightboxLocation"></span></p>
+                    <p><i class="fas fa-info-circle"></i> <span id="lightboxStory"></span></p>
+                </div>
+            </div>
+        </div>
+        <button class="lightbox-prev" onclick="changeImage(-1)">&#10094;</button>
+        <button class="lightbox-next" onclick="changeImage(1)">&#10095;</button>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Have questions about our programs or want to collaborate? We'd love to hear from you.</p>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>Bamburi, Mombasa Road, ELIFA Centre, Mombasa, Kenya</div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>hello@elafa.org</div>
+                    </div>
+                    <div class="contact-detail">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>+254 706 075 347</div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault();">
+                    <label for="contactName" class="sr-only">Your Name</label>
+                    <input type="text" id="contactName" name="name" placeholder="Your Name" aria-label="Name" required>
+                    <label for="contactEmail" class="sr-only">Email Address</label>
+                    <input type="email" id="contactEmail" name="email" placeholder="Email Address" aria-label="Email" required>
+                    <label for="contactMessage" class="sr-only">Your Message</label>
+                    <textarea id="contactMessage" name="message" rows="4" placeholder="Your message..." aria-label="Message" required></textarea>
+                    <button type="submit" class="btn-primary" id="sendMessageBtn" style="background: var(--primary); width: fit-content;">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section - Carousel Slider -->
+    <section id="partners" class="partners-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Trusted Partners</h2>
+                <p>Collaborating with organizations that share our vision for a better Africa</p>
+            </div>
+            
+            <div class="partners-carousel-container">
+                <div class="partners-carousel">
+                    <div class="partners-track" id="partnersTrack">
+                        <!-- Partner 1 -->
+                        <div class="partner-slide">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="assets/images/partner-1.png" alt="Mombasa County Government" onerror="this.src='https://placehold.co/150x100/0f5c3f/white?text=Mombasa+County'">
+                                </div>
+                                <div class="partner-info">
+                                    <h4>Mombasa County Government</h4>
+                                    <p>Local Government Partner</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Partner 2 -->
+                        <div class="partner-slide">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="assets/images/partner-2.png" alt="E-FUNZA" onerror="this.src='https://placehold.co/150x100/0f5c3f/white?text=E-FUNZA'">
+                                </div>
+                                <div class="partner-info">
+                                    <h4>E-FUNZA</h4>
+                                    <p>Education & Health</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Partner 3 -->
+                        <div class="partner-slide">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="assets/images/partner-3.png" alt="Taita Innovation Hub" onerror="this.src='https://placehold.co/150x100/0f5c3f/white?text=Taita+Innovation+Hub'">
+                                </div>
+                                <div class="partner-info">
+                                    <h4>Taita Innovation Hub</h4>
+                                    <p>Technology & Innovation</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Partner 4 -->
+                        <div class="partner-slide">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="assets/images/partner-4.png" alt="Cocoa Collection Hotels" onerror="this.src='https://placehold.co/150x100/0f5c3f/white?text=Cocoa+Collection'">
+                                </div>
+                                <div class="partner-info">
+                                    <h4>Cocoa Collection Hotels</h4>
+                                    <p>Tourism & Hospitality</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Partner 5 -->
+                        <div class="partner-slide">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="assets/images/partner-5.png" alt="Bloomberg Philanthropies" onerror="this.src='https://placehold.co/150x100/0f5c3f/white?text=Bloomberg'">
+                                </div>
+                                <div class="partner-info">
+                                    <h4>Bloomberg Philanthropies</h4>
+                                    <p>Community Development</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Duplicate partners for seamless infinite scroll -->
+                        <!-- Partner 1 (duplicate) -->
+                        <div class="partner-slide">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="assets/images/partner-1.png" alt="UMombasa County Government" onerror="this.src='https://placehold.co/150x100/0f5c3f/white?text=Mombasa+County'">
+                                </div>
+                                <div class="partner-info">
+                                    <h4>Mombasa County Government</h4>
+                                    <p>Local Government Partner</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Partner 2 (duplicate) -->
+                        <div class="partner-slide">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="assets/images/partner-2.png" alt="E-FUNZA" onerror="this.src='https://placehold.co/150x100/0f5c3f/white?text=E-FUNZA'">
+                                </div>
+                                <div class="partner-info">
+                                    <h4>E-FUNZA</h4>
+                                    <p>Education & Health</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <button class="carousel-btn prev-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                
+            </div>
+            
+            <!-- Carousel Indicators -->
+            <div class="carousel-dots" id="carouselDots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="assets/images/logo.png" alt="ELAFA Logo" class="logo-img" onerror="this.src='https://placehold.co/200x60/0f5c3f/white?text=ELAFA'">
+                <p>Empowerment • Leadership • Accessibility • Flexibility • Advocacy</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#programs">Programs</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#team">Team</a>
+                <a href="#partners">Partners</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 ELAFA Foundation — E-Lite Ability Foundation Africa.</p>
+        </div>
+    </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+</body>
+</html> 
